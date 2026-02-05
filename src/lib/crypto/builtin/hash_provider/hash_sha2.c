@@ -31,9 +31,10 @@
  */
 
 #include "crypto_int.h"
-#include "sha2.h"
 
 #ifdef K5_BUILTIN_SHA2
+
+#include "sha2.h"
 
 static krb5_error_code
 k5_sha256_hash(const krb5_crypto_iov *data, size_t num_data, krb5_data *output)

@@ -31,9 +31,9 @@
  * SUCH DAMAGE.
  */
 
-#include "sha2.h"
-
 #ifdef K5_BUILTIN_SHA2
+
+#include "sha2.h"
 
 #ifdef K5_BE
 #define WORDS_BIGENDIAN
